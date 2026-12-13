@@ -2,7 +2,7 @@
 
 A small static web app to generate Google dorks for authorized reconnaissance.
 
-**Live demo:** https://0xincainsider.github.io/dorktool/
+**Live demo:** https://blurrybytez.github.io/dorktool/
 
 ---
 
@@ -23,7 +23,7 @@ It runs entirely in the browser. No backend, no tracking, no data collection.
 Open the live demo or run it locally:
 
 ```bash
-git clone https://github.com/0xincainsider/dorktool.git
+git clone https://github.com/blurrybytez/dorktool.git
 cd dorktool
 # open index.html in your browser
 ```
